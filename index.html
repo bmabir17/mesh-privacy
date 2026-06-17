@@ -1,0 +1,125 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <meta name="robots" content="index,follow" />
+  <meta name="description" content="Privacy Policy for the Mesh Meeting Minutes Android app." />
+  <title>Privacy Policy — Mesh Meeting Minutes</title>
+  <style>
+    :root {
+      --bg: #ffffff; --fg: #1a1c22; --muted: #5b606e; --accent: #4f46e5;
+      --card: #f6f7fb; --border: #e7e9f3;
+    }
+    @media (prefers-color-scheme: dark) {
+      :root { --bg: #0f1117; --fg: #e5e7eb; --muted: #9aa0ad; --accent: #a5b4fc;
+              --card: #1a1d27; --border: #2a2e3b; }
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0; background: var(--bg); color: var(--fg);
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+      line-height: 1.65; font-size: 17px;
+    }
+    .wrap { max-width: 760px; margin: 0 auto; padding: 40px 20px 72px; }
+    header { border-bottom: 1px solid var(--border); padding-bottom: 20px; margin-bottom: 28px; }
+    h1 { font-size: 1.9rem; margin: 0 0 6px; letter-spacing: -0.01em; }
+    h2 { font-size: 1.15rem; margin: 32px 0 8px; }
+    .meta { color: var(--muted); font-size: 0.95rem; }
+    .meta strong { color: var(--fg); }
+    p, li { color: var(--fg); }
+    ul { padding-left: 1.25rem; }
+    li { margin: 6px 0; }
+    a { color: var(--accent); }
+    .callout {
+      background: var(--card); border: 1px solid var(--border); border-radius: 12px;
+      padding: 14px 18px; margin: 22px 0;
+    }
+    code { background: var(--card); border: 1px solid var(--border); border-radius: 6px;
+           padding: 1px 6px; font-size: 0.9em; }
+    footer { color: var(--muted); font-size: 0.9rem; margin-top: 40px;
+             border-top: 1px solid var(--border); padding-top: 18px; }
+  </style>
+</head>
+<body>
+  <main class="wrap">
+    <header>
+      <h1>Privacy Policy for Mesh Meeting Minutes</h1>
+      <p class="meta">
+        <strong>Last updated:</strong> 18 June 2026 &nbsp;·&nbsp;
+        <strong>Provider:</strong> bmabir &nbsp;·&nbsp;
+        <strong>Contact:</strong> <a href="mailto:mesh-meeting-minutes-support@googlegroups.com">mesh-meeting-minutes-support@googlegroups.com</a>
+      </p>
+    </header>
+
+    <div class="callout">
+      <strong>In short:</strong> your meeting audio, transcripts, minutes, and translations are created and
+      kept <strong>on your device</strong>. Only your account email (if you sign in), optional AI
+      “skill” guidance text, and anonymous usage/diagnostics ever leave the device.
+    </div>
+
+    <h2>1. Overview</h2>
+    <p>Mesh Meeting Minutes records meetings and turns them into transcripts and minutes using
+    <strong>on-device</strong> AI. We designed it to keep your meeting content on your device. This policy
+    explains the limited data that does leave your device and why.</p>
+
+    <h2>2. Data that never leaves your device</h2>
+    <p>Your audio recordings, transcripts, AI-generated minutes, translations, and speaker labels are
+    stored and processed <strong>entirely on your device</strong>. We do not upload, collect, or have
+    access to them. Your phone number (if you add one to your profile) is also stored only on your device.</p>
+
+    <h2>3. Data we collect</h2>
+    <ul>
+      <li><strong>Account information (optional).</strong> If you sign in, Firebase Authentication
+        processes your email address and, for Google sign-in, your Google profile (name, photo). Sign-in
+        is optional; the app is fully usable signed out.</li>
+      <li><strong>AI “skill” guidance (optional).</strong> When you accept an AI-improvement suggestion or
+        type custom steering text and you are signed in with “Help improve global skills” enabled, that
+        short <strong>guidance text</strong> (never your audio or transcripts) is uploaded to our Firestore
+        database and aggregated, with personal names removed, into a shared skill set that improves the app
+        for everyone. You can turn this off in Settings or by signing out.</li>
+      <li><strong>Usage and diagnostics.</strong> We use Firebase Analytics, Crashlytics, and Performance
+        Monitoring to collect anonymous usage events, crash reports, performance traces, app/device
+        information, identifiers, and coarse (IP-based) location. This contains <strong>no meeting
+        content</strong>.</li>
+    </ul>
+
+    <h2>4. How we use data</h2>
+    <p>To provide and maintain the app and your account, to improve the on-device AI (“skills”), and to
+    understand usage, diagnose crashes, and monitor performance.</p>
+
+    <h2>5. Sharing</h2>
+    <p>We do not sell your data. Data is processed by <strong>Google (Firebase)</strong> as our service
+    provider. The curated, anonymised global “skill” set is made available to other users of the app.</p>
+
+    <h2>6. Retention &amp; deletion</h2>
+    <p>Account and uploaded skill data persist until you request deletion. To delete your account and
+    associated cloud data, email
+    <a href="mailto:mesh-meeting-minutes-support@googlegroups.com">mesh-meeting-minutes-support@googlegroups.com</a>.
+    On-device data is removed by clearing the app’s storage or uninstalling. Recorded audio is
+    auto-deleted on-device after 30 days (per your “Save audio” setting).</p>
+
+    <h2>7. Security</h2>
+    <p>All data in transit is encrypted (TLS). On-device data is protected by Android’s app sandbox.</p>
+
+    <h2>8. Children</h2>
+    <p>The app is not directed to or intended for use by children under the age of 13.</p>
+
+    <h2>9. Permissions</h2>
+    <ul>
+      <li><strong>Microphone</strong> — used only to record meetings for on-device transcription; audio is
+        never transmitted.</li>
+      <li><strong>Notifications</strong> — to tell you when AI minutes are ready.</li>
+      <li><strong>Internet</strong> — for sign-in, skill sync, model downloads, and diagnostics.</li>
+    </ul>
+
+    <h2>10. Changes</h2>
+    <p>We will update this policy as needed and post the new “Last updated” date.</p>
+
+    <h2>11. Contact</h2>
+    <p><a href="mailto:mesh-meeting-minutes-support@googlegroups.com">mesh-meeting-minutes-support@googlegroups.com</a> · bmabir</p>
+
+    <footer>© 2026 bmabir · Mesh Meeting Minutes</footer>
+  </main>
+</body>
+</html>
