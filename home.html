@@ -82,6 +82,24 @@
     .trust { display: flex; flex-wrap: wrap; gap: 10px 22px; margin-top: 34px; color: var(--muted); font-weight: 600; font-size: 0.95rem; }
     .trust span { display: inline-flex; align-items: center; gap: 8px; }
     .trust svg { width: 18px; height: 18px; color: var(--accent); }
+    .hero-grid { display: grid; grid-template-columns: 1.05fr 0.95fr; gap: 48px; align-items: center; }
+    .hero-copy { min-width: 0; }
+    .hero-visual { display: flex; justify-content: center; }
+    .phone-frame {
+      width: 100%; max-width: 300px; border-radius: 30px; padding: 10px;
+      background: var(--card); border: 1px solid var(--border); box-shadow: var(--shadow);
+    }
+    .phone-frame img { width: 100%; display: block; border-radius: 22px; }
+    @media (max-width: 860px) {
+      .hero-grid { grid-template-columns: 1fr; gap: 40px; }
+      .hero-visual { order: 2; }
+      .phone-frame { max-width: 260px; }
+    }
+    .video-wrap {
+      max-width: 330px; margin: 0 auto; aspect-ratio: 9 / 16; border-radius: 26px;
+      overflow: hidden; box-shadow: var(--shadow); border: 1px solid var(--border); background: #000;
+    }
+    .video-wrap iframe { width: 100%; height: 100%; border: 0; display: block; }
 
     /* ---- Sections ---- */
     section.block { padding: 76px 0; }
@@ -156,6 +174,7 @@
       </div>
       <div class="nav-links">
         <a class="navlink" href="#features">Features</a>
+        <a class="navlink" href="#demo">Demo</a>
         <a class="navlink" href="#use-cases">Use cases</a>
         <a class="navlink" href="#privacy">Privacy</a>
         <a class="btn btn-ghost" href="./index.html">Privacy Policy</a>
@@ -165,21 +184,29 @@
 
   <!-- HERO -->
   <header class="hero">
-    <div class="wrap">
-      <span class="pill"><span class="dot"></span> Coming soon to Google Play</span>
-      <h1>Your meetings, captured and understood — entirely on your phone.</h1>
-      <p class="lead">Mesh Meeting Minutes records a conversation, writes the transcript, labels who spoke,
-        and turns it into clean AI minutes — all on-device. No cloud, no per-minute fees, no eavesdropping.</p>
-      <div class="hero-cta">
-        <a class="btn btn-primary" href="#features">Explore features
-          <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
-        </a>
-        <a class="btn btn-ghost" href="#use-cases">See use cases</a>
+    <div class="wrap hero-grid">
+      <div class="hero-copy">
+        <span class="pill"><span class="dot"></span> Coming soon to Google Play</span>
+        <h1>Your meetings, captured and understood — entirely on your phone.</h1>
+        <p class="lead">Mesh Meeting Minutes records a conversation, writes the transcript, labels who spoke,
+          and turns it into clean AI minutes — all on-device. No cloud, no per-minute fees, no eavesdropping.</p>
+        <div class="hero-cta">
+          <a class="btn btn-primary" href="#demo">Watch the demo
+            <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M8 5v14l11-7z"/></svg>
+          </a>
+          <a class="btn btn-ghost" href="#features">Explore features</a>
+        </div>
+        <div class="trust">
+          <span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="5" y="11" width="14" height="10" rx="2"/><path d="M8 11V7a4 4 0 0 1 8 0v4"/></svg> 100% on-device</span>
+          <span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M2 12h20M12 2a15 15 0 0 1 0 20M12 2a15 15 0 0 0 0 20"/><circle cx="12" cy="12" r="10"/></svg> Works fully offline</span>
+          <span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><path d="M9.5 9.5a2.5 2.5 0 1 1 3.5 2.3c-.8.4-1 .8-1 1.7M12 17h.01"/></svg> No subscription, no ads</span>
+        </div>
       </div>
-      <div class="trust">
-        <span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="5" y="11" width="14" height="10" rx="2"/><path d="M8 11V7a4 4 0 0 1 8 0v4"/></svg> 100% on-device</span>
-        <span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M2 12h20M12 2a15 15 0 0 1 0 20M12 2a15 15 0 0 0 0 20"/><circle cx="12" cy="12" r="10"/></svg> Works fully offline</span>
-        <span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><path d="M9.5 9.5a2.5 2.5 0 1 1 3.5 2.3c-.8.4-1 .8-1 1.7M12 17h.01"/></svg> No subscription, no ads</span>
+      <div class="hero-visual">
+        <div class="phone-frame">
+          <img src="./feature_showcase.gif" alt="Mesh Meeting Minutes — animated tour of the app"
+               loading="lazy" onerror="this.closest('.hero-visual').style.display='none'" />
+        </div>
       </div>
     </div>
   </header>
@@ -227,8 +254,27 @@
     </div>
   </section>
 
+  <!-- WATCH DEMO (YouTube Short) -->
+  <section class="block" id="demo" style="background: var(--card-2);">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">Watch the demo</span>
+        <h2>See Mesh in action</h2>
+        <p>A quick look at recording, transcription, and AI minutes — all running on-device.</p>
+      </div>
+      <div class="video-wrap">
+        <iframe src="https://www.youtube.com/embed/758hSygPpFg"
+          title="Mesh Meeting Minutes demo"
+          loading="lazy"
+          allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+          referrerpolicy="strict-origin-when-cross-origin"
+          allowfullscreen></iframe>
+      </div>
+    </div>
+  </section>
+
   <!-- SHOWCASE (optional images — upload alongside this page) -->
-  <section class="block" style="background: var(--card-2);">
+  <section class="block">
     <div class="wrap">
       <div class="section-head">
         <span class="eyebrow">A look inside</span>
